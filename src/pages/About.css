@@ -1,0 +1,25 @@
+.about {
+    height: 85vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.about h1 {
+    font-size: 50px;
+    color: #2563eb;
+}
+
+.about p {
+    font-size: 20px;
+    color: #555;
+    margin-top: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.about p b {
+    color: #2563eb;
+}
